@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Delivery</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+    }
+
+    /* Navbar */
+    nav{
+      background:orange;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:15px;
+      font-size:18px;
+    }
+
+    /* Hero Section */
+    .hero{
+      background:#ffe0b2;
+      text-align:center;
+      padding:80px 20px;
+    }
+
+    .hero h1{
+      font-size:40px;
+    }
+
+    /* Services */
+    .services{
+      text-align:center;
+      padding:40px;
+    }
+
+    .box{
+      background:#f4f4f4;
+      margin:15px;
+      padding:20px;
+      border-radius:10px;
+    }
+
+    /* Contact */
+    .contact{
+      text-align:center;
+      padding:40px;
+    }
+
+    input, textarea{
+      width:80%;
+      padding:10px;
+      margin:10px;
+    }
+
+    button{
+      background:orange;
+      color:white;
+      border:none;
+      padding:10px 20px;
+    }
+
+    /* Footer */
+    footer{
+      background:black;
+      color:white;
+      text-align:center;
+      padding:15px;
+    }
+
+    /* Responsive */
+    @media(max-width:600px){
+      .hero h1{
+        font-size:28px;
+      }
+
+      nav a{
+        display:block;
+        margin:10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Food Delivery Website</h1>
+    <p>Delicious food at your doorstep</p>
+    <button>Order Now</button>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <h2>Our Services</h2>
+
+    <div class="box">
+      <h3>Fast Delivery</h3>
+      <p>Quick delivery service</p>
+    </div>
+
+    <div class="box">
+      <h3>Fresh Food</h3>
+      <p>Healthy and tasty meals</p>
+    </div>
+
+    <div class="box">
+      <h3>24/7 Support</h3>
+      <p>Customer support anytime</p>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name"><br>
+      <input type="email" placeholder="Your Email"><br>
+      <textarea placeholder="Message"></textarea><br>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Food Delivery</p>
+  </footer>
+
+</body>
+</html>
